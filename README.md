@@ -182,4 +182,4 @@ Modern evergreen browsers. Uses `clip-path` (hex cells), `ResizeObserver`, and p
 
 ## License
 
-MIT © Sand Crab Studio.
+MIT © [Strange Query](https://strangequery.com).
