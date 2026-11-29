@@ -1,5 +1,5 @@
 // <honeycomb-heatmap> — a thin custom-element wrapper around honeycomb().
-// MIT © Sand Crab Studio.
+// MIT © Strange Query.
 //
 // Renders into its own light DOM (so the global honeycomb.css applies — remember to include it).
 //

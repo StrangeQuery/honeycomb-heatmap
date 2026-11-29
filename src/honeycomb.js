@@ -1,5 +1,5 @@
 // honeycomb-heatmap — a zero-dependency activity / contribution heatmap (hexagon or square).
-// MIT © Sand Crab Studio.
+// MIT © Strange Query.
 //
 //   honeycomb(container, data, options)
 //
