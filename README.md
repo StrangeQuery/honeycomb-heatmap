@@ -8,7 +8,7 @@ A tiny, **zero-dependency** activity / contribution heatmap — GitHub-style, bu
 - Legend, "last active" stats, per-row labels/badges — all optional
 - **Themeable** entirely through CSS custom properties
 
-**▶ [Live demo](https://sandcrab.studio/freebies/honeycomb/)** · **[GitHub repo](https://github.com/Sand-Crab-Studio/honeycomb-heatmap)** · or open [`demo/index.html`](demo/index.html) locally to retune it yourself.
+**▶ [Live demo](https://strangequery.com/freebies/honeycomb-heatmap/)** · **[GitHub repo](https://github.com/StrangeQuery/honeycomb-heatmap)** · or open [`demo/index.html`](demo/index.html) locally to retune it yourself.
 
 ## Install
 
@@ -17,9 +17,9 @@ No build, no dependencies — it's two plain ES-module files. Use whichever fits
 **Load from a CDN** — jsDelivr serves the repo directly, nothing to install:
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Sand-Crab-Studio/honeycomb-heatmap/src/honeycomb.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/StrangeQuery/honeycomb-heatmap/src/honeycomb.css">
 <script type="module">
-  import { honeycomb } from 'https://cdn.jsdelivr.net/gh/Sand-Crab-Studio/honeycomb-heatmap/src/honeycomb.js';
+  import { honeycomb } from 'https://cdn.jsdelivr.net/gh/StrangeQuery/honeycomb-heatmap/src/honeycomb.js';
 </script>
 ```
 
@@ -182,4 +182,4 @@ Modern evergreen browsers. Uses `clip-path` (hex cells), `ResizeObserver`, and p
 
 ## License
 
-MIT © [Sand Crab Studio](https://sandcrab.studio).
+MIT © Sand Crab Studio.

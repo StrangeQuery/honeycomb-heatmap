@@ -37,12 +37,12 @@
   ],
   "license": "MIT",
   "author": "Sand Crab Studio",
-  "homepage": "https://github.com/Sand-Crab-Studio/honeycomb-heatmap#readme",
+  "homepage": "https://github.com/StrangeQuery/honeycomb-heatmap#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Sand-Crab-Studio/honeycomb-heatmap.git"
+    "url": "git+https://github.com/StrangeQuery/honeycomb-heatmap.git"
   },
   "bugs": {
-    "url": "https://github.com/Sand-Crab-Studio/honeycomb-heatmap/issues"
+    "url": "https://github.com/StrangeQuery/honeycomb-heatmap/issues"
   }
 }
